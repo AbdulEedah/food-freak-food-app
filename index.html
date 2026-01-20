@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Silver Skillet - Order Your Favourite Food</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="index.css" />
+</head>
+
+<body>
+
+<header class="header">
+    <div class="container">
+        <div class="nav-wrapper">
+
+            <div class="logo">
+                <h1>Silver Skillet</h1>
+            </div>
+
+            <nav class="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="menu.html" class="nav-link">Menu</a>
+                <a href="events.html" class="nav-link">Events</a>
+                <a href="classes.html" class="nav-link">Classes</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+
+                <!-- Search -->
+                <input type="text" id="searchInput" placeholder="Search food..." />
+
+                <!-- Cart -->
+                <button class="icon-btn" onclick="window.location.href='cart.html'">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </button>
+
+                <!-- Login -->
+                <button class="btn-signin" onclick="window.location.href='login.html'">
+                    Sign in
+                </button>
+
+                <button class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="mobile-menu">
+        <nav class="mobile-nav">
+            <a href="#home" class="mobile-nav-link active">Home</a>
+            <a href="menu.html" class="mobile-nav-link">Menu</a>
+            <a href="events.html" class="mobile-nav-link">Events</a>
+            <a href="classes.html" class="mobile-nav-link">Classes</a>
+            <a href="#contact" class="mobile-nav-link">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="container">
+        <div class="hero-content">
+            <h2>Delicious Moments with Silver Skillet</h2>
+            <p>
+                Discover local and international dishes made with love, fresh ingredients, 
+                and bold flavors. Your satisfaction is our mission.
+            </p>
+            <button class="btn-primary" onclick="window.location.href='menu.html'">
+                Explore Menu
+            </button>
+        </div>
+    </div>
+</section>
+
+<!-- MENU CATEGORY PREVIEW -->
+<section class="menu-section">
+    <div class="container">
+
+        <h3 class="section-title">Explore Our Categories</h3>
+
+        <div class="categories-grid">
+            <div class="category-item">🥗 <span>Salad</span></div>
+            <div class="category-item">🍝 <span>Pasta</span></div>
+            <div class="category-item">🍜 <span>Noodles</span></div>
+            <div class="category-item">🍔 <span>Burger</span></div>
+            <div class="category-item">🍕 <span>Pizza</span></div>
+            <div class="category-item">🍗 <span>Local Dishes</span></div>
+        </div>
+
+        <h3 class="section-title">Top Dishes Near You</h3>
+        <div class="food-grid" id="foodGrid">
+            <!-- Food Cards will load from app.js -->
+        </div>
+
+    </div>
+</section>
+
+<!-- EVENT PROMO -->
+<section class="special-section">
+    <div class="container special-box">
+        <h2>Book Us For Your Next Event 🎉</h2>
+        <p>
+            Weddings, birthdays, corporate meetings or private dining –
+            Silver Skillet makes every event unforgettable.
+        </p>
+        <a href="events.html" class="btn-primary">Book Event</a>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer" id="contact">
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <div>
+                <h3>Silver Skillet</h3>
+                <p>Delivering happiness, one meal at a time.</p>
+            </div>
+
+            <div>
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Team</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Cookie Policy</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>Contact</h4>
+                <ul>
+                    <li>Email: hello@silverskillet.com</li>
+                    <li>Phone: +234 123 456 7890</li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 Silver Skillet. All rights reserved.</p>
+        </div>
+
+    </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

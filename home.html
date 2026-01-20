@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Freak - Order Your Favourite Food</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    </head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <h1>Food Freak.</h1>
+                </div>
+                
+                <nav class="nav-menu">
+                    <a href="#home" class="nav-link active">home</a>
+                    <a href="#menu" class="nav-link">menu</a>
+                    <a href="#mobile-app" class="nav-link">mobile app</a>
+                    <a href="#contact" class="nav-link">contact us</a>
+                </nav>
+
+                <div class="nav-actions">
+                    <button class="icon-btn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <button class="icon-btn cart-btn">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </button>
+                    <button class="btn-signin">sign in</button>
+                    <button class="mobile-menu-btn">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="mobile-menu">
+            <nav class="mobile-nav">
+                <a href="#home" class="mobile-nav-link active">home</a>
+                <a href="#menu" class="mobile-nav-link">menu</a>
+                <a href="#mobile-app" class="mobile-nav-link">mobile app</a>
+                <a href="#contact" class="mobile-nav-link">contact us</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Order your favourite food here</h2>
+                <p>Choose from a diverse menu featuring a delectable array of dishes crafted with the finest ingredients and culinary expertise. Our mission is to satisfy your cravings and elevate your dining experience, one delicious meal at a time.</p>
+                <button class="btn-primary">View Menu</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="menu-section" id="menu">
+        <div class="container">
+            <h3 class="section-title">Explore our menu</h3>
+            <p class="section-description">Choose from a diverse menu featuring a delectable array of dishes. Our mission is to satisfy your cravings and elevate your dining experience, one dish at a time.</p>
+            
+            <div class="categories-grid">
+                <div class="category-item">
+                    <div class="category-icon">🥗</div>
+                    <span class="category-name">Salad</span>
+                </div>
+                <div class="category-item">
+                    <div class="category-icon">🌯</div>
+                    <span class="category-name">Rolls</span>
+                </div>
+                <div class="category-item">
+                    <div class="category-icon">🍰</div>
+                    <span class="category-name">Desserts</span>
+                </div>
+                <div class="category-item">
+                    <div class="category-icon">🥪</div>
+                    <span class="category-name">Sandwich</span>
+                </div>
+                <div class="category-item">
+                    <div class="category-icon">🎂</div>
+                    <span class="category-name">Cake</span>
+                </div>
+                <div class="category-item">
+                    <div class="category-icon">🥬</div>
+                    <span class="category-name">Pure Veg</span>
+                </div>
+                <div class="category-item">
+                    <div class="category-icon">🍝</div>
+                    <span class="category-name">Pasta</span>
+                </div>
+                <div class="category-item">
+                    <div class="category-icon">🍜</div>
+                    <span class="category-name">Noodles</span>
+                </div>
+            </div>
+
+            <h3 class="section-title">Top dishes near you</h3>
+            <div class="food-grid" id="foodGrid"></div>
+        </div>
+    </section>
+
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h3>Food Freak.</h3>
+                    <p>Delivering happiness, one meal at a time.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Team</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li>Email: hello@foodfreak.com</li>
+                        <li>Phone: +234 123 456 7890</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Food Freak. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+<script>
+    home.js
+</script>
